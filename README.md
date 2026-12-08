@@ -256,3 +256,4 @@ If you're hiring — or just want to talk about agents, embeddings, hybrid retri
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=120&section=footer" width="100%"/>
 
 </div>
+ 
